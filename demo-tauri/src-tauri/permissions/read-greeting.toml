@@ -1,0 +1,4 @@
+[[permission]]
+identifier = "read-greeting"
+description = "Allows the frontend to invoke read_greeting, which reads the bundled resources/greeting.txt file. No other filesystem access is granted."
+commands.allow = ["read_greeting"]

@@ -1,0 +1,1 @@
+Bonjour depuis Rust ! Ce texte a ete lu sur disque par la commande Tauri read_greeting, autorisee explicitement via une capability dans src-tauri/capabilities/default.json.

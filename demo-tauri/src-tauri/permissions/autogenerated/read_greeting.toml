@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-read-greeting"
+description = "Enables the read_greeting command without any pre-configured scope."
+commands.allow = ["read_greeting"]
+
+[[permission]]
+identifier = "deny-read-greeting"
+description = "Denies the read_greeting command without any pre-configured scope."
+commands.deny = ["read_greeting"]
